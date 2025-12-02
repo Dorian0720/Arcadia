@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "Rhinocéros",
+        "latin": "Rhinocerotidae",
+        "image": "https:\/\/source.unsplash.com\/1200x800\/?rhinoceros",
+        "gallery": [
+            "https:\/\/source.unsplash.com\/1200x800\/?rhinoceros",
+            "https:\/\/source.unsplash.com\/1200x800\/?rhino",
+            "https:\/\/source.unsplash.com\/1200x800\/?rhinoceros,animal",
+            "https:\/\/source.unsplash.com\/1200x800\/?rhinoceros,portrait",
+            "https:\/\/source.unsplash.com\/1200x800\/?rhino,closeup"
+        ],
+        "habitat": "Savane, prairies",
+        "diet": "Herbivore",
+        "description": "Grand mammifère doté d'une peau épaisse et d'une ou plusieurs cornes sur le museau."
+    },
+    {
+        "id": 2,
+        "name": "Tigre",
+        "latin": "Panthera tigris",
+        "image": "https:\/\/source.unsplash.com\/1200x800\/?tiger",
+        "gallery": [
+            "https:\/\/source.unsplash.com\/1200x800\/?tiger",
+            "https:\/\/source.unsplash.com\/1200x800\/?tiger,animal",
+            "https:\/\/source.unsplash.com\/1200x800\/?tiger,closeup",
+            "https:\/\/source.unsplash.com\/1200x800\/?tiger,stripes",
+            "https:\/\/source.unsplash.com\/1200x800\/?tiger,portrait"
+        ],
+        "habitat": "Forêts, mangroves",
+        "diet": "Carnivore",
+        "description": "Grand félin rayé, puissant chasseur solitaire."
+    },
+    {
+        "id": 3,
+        "name": "Éléphant",
+        "latin": "Elephantidae",
+        "image": "https:\/\/source.unsplash.com\/1200x800\/?elephant",
+        "gallery": [
+            "https:\/\/source.unsplash.com\/1200x800\/?elephant",
+            "https:\/\/source.unsplash.com\/1200x800\/?elephant,africa",
+            "https:\/\/source.unsplash.com\/1200x800\/?elephant,herd",
+            "https:\/\/source.unsplash.com\/1200x800\/?elephant,tusk",
+            "https:\/\/source.unsplash.com\/1200x800\/?elephant,closeup"
+        ],
+        "habitat": "Forêts, savanes",
+        "diet": "Herbivore",
+        "description": "Plus grand mammifère terrestre, connu pour sa trompe et sa mémoire."
+    },
+    {
+        "id": 4,
+        "name": "Girafe",
+        "latin": "Giraffa camelopardalis",
+        "image": "https:\/\/source.unsplash.com\/1200x800\/?giraffe",
+        "gallery": [
+            "https:\/\/source.unsplash.com\/1200x800\/?giraffe",
+            "https:\/\/source.unsplash.com\/1200x800\/?giraffe,animal",
+            "https:\/\/source.unsplash.com\/1200x800\/?giraffe,neck",
+            "https:\/\/source.unsplash.com\/1200x800\/?giraffe,herd",
+            "https:\/\/source.unsplash.com\/1200x800\/?giraffe,portrait"
+        ],
+        "habitat": "Savane",
+        "diet": "Herbivore",
+        "description": "Mammifère très grand au cou allongé, se nourrit des feuilles des arbres."
+    },
+    {
+        "id": 5,
+        "name": "Zèbre",
+        "latin": "Equus quagga",
+        "image": "https:\/\/source.unsplash.com\/1200x800\/?zebra",
+        "gallery": [
+            "https:\/\/source.unsplash.com\/1200x800\/?zebra",
+            "https:\/\/source.unsplash.com\/1200x800\/?zebra,animal",
+            "https:\/\/source.unsplash.com\/1200x800\/?zebra,stripes",
+            "https:\/\/source.unsplash.com\/1200x800\/?zebra,herd",
+            "https:\/\/source.unsplash.com\/1200x800\/?zebra,portrait"
+        ],
+        "habitat": "Savane",
+        "diet": "Herbivore",
+        "description": "Cheval rayé, bien adapté aux plaines africaines."
+    },
+    {
+        "id": 6,
+        "name": "Singe",
+        "latin": "Primates",
+        "image": "https:\/\/source.unsplash.com\/1200x800\/?monkey",
+        "gallery": [
+            "https:\/\/source.unsplash.com\/1200x800\/?monkey",
+            "https:\/\/source.unsplash.com\/1200x800\/?chimpanzee",
+            "https:\/\/source.unsplash.com\/1200x800\/?monkey,portrait",
+            "https:\/\/source.unsplash.com\/1200x800\/?monkey,closeup",
+            "https:\/\/source.unsplash.com\/1200x800\/?monkey,forest"
+        ],
+        "habitat": "Forêts tropicales",
+        "diet": "Omnivore",
+        "description": "Primates intelligents et agiles vivant dans les arbres."
+    }
+]
